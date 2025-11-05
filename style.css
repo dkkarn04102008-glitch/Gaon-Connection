@@ -1,0 +1,142 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f9fa;
+  color: #333;
+}
+
+header {
+  background-color: #388e3c;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px;
+  background: #e8f5e9;
+}
+
+button {
+  background: #388e3c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+button:hover {
+  background: #2e7d32;
+}
+
+footer {
+  background: #388e3c;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
+.hero img {
+  border-radius: 10px;
+  margin: 15px 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  width: 80%;
+  max-width: 400px;
+}
+.artisans {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+}
+
+.artisans h2 {
+  font-size: 2em;
+  color: #333;
+}
+
+.artisans p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.artisan-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.artisan-card {
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+  max-width: 250px;
+}
+
+.artisan-card:hover {
+  transform: translateY(-5px);
+}
+
+.artisan-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+.pincode-section {
+  text-align: center;
+  background-color: #eef7f0;
+  padding: 40px 20px;
+  border-radius: 10px;
+  margin: 30px auto;
+  width: 80%;
+  max-width: 600px;
+}
+
+.pincode-section input {
+  padding: 10px;
+  width: 60%;
+  border: 2px solid #2c7a7b;
+  border-radius: 8px;
+  font-size: 1em;
+}
+
+.pincode-section button {
+  padding: 10px 20px;
+  margin-left: 10px;
+  background-color: #2c7a7b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.pincode-section button:hover {
+  background-color: #25665f;
+}
+
+.pincode-card {
+  background: white;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  text-align: left;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaon Connection | Empowering Rural India</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌾 Gaon Connection 🌾</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="schemes.html">Schemes</a>
+      <a href="market.html">Local Market</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Connecting Villages Digitally</h2>
+    <p>One platform for government schemes, markets, education, and more.</p>
+    <button onclick="window.location.href='schemes.html'">Explore Now</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Gaon Connection | Made with ❤️ for Atmanirbhar Bharat</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<section class="hero">
+  <h2>Empowering Local Electricians & Artisans</h2>
+  <img src="images/artisan.jpg" alt="Local artisan weaving basket" width="400">
+  <p>Gaon Connect helps skilled artisans showcase their work and find better opportunities.</p>
+</section>
+<section class="artisans">
+  <h2>Local Artisans & Electricians</h2>
+  <p>Empowering rural talent through digital visibility and local opportunities.</p>
+
+  <div class="artisan-gallery">
+    <div class="artisan-card">
+      <img src="images/electrician.jpg" alt="Local Electrician">
+      <h3>Ramesh – Electrician</h3>
+      <p>Expert in wiring, solar setup, and home electrical maintenance in nearby villages.</p>
+    </div>
+
+    <div class="artisan-card">
+      <img src="images/carpenter.jpg" alt="Local Carpenter">
+      <h3>Mohit – Carpenter</h3>
+      <p>Crafts handmade wooden furniture and repairs at affordable rates.</p>
+    </div>
+
+    <div class="artisan-card">
+      <img src="images/potter.jpg" alt="Potter">
+      <h3>Kiran – Potter</h3>
+      <p>Creates eco-friendly pots and traditional clayware to promote swadeshi art.</p>
+    </div>
+
+    <div class="artisan-card">
+      <img src="images/tailor.jpg" alt="Tailor">
+      <h3>Sunita – Tailor</h3>
+      <p>Designs and stitches local clothes while training women in the community.</p>
+    </div>
+  </div>
+</section>
+<section class="pincode-section">
+  <h2>Find Local Information by Pincode</h2>
+  <input type="text" id="pincodeInput" placeholder="Enter your Pincode">
+  <button onclick="getPincodeData()">Search</button>
+
+  <div id="pincodeResult"></div>
+</section>
+<section class="artisans">
+  <h2>Local Artisans Near You</h2>
+  <div id="artisan-gallery" class="artisan-gallery">
+    <!-- Artisans will appear here using JS -->
+  </div>
+</section>
